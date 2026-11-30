@@ -4,7 +4,8 @@
   s.textContent='html,body{touch-action:pan-x pan-y}'
    +'.irohEnd{overflow-x:clip!important;overflow-y:visible!important}'
    +'.irohEnd .lab-wrap{z-index:3}'
-   +'[class*="header_lang"]{visibility:hidden!important;pointer-events:none!important}';
+   +'[class*="header_lang"]{visibility:hidden!important;pointer-events:none!important}'
+   +'.aside_scroll{white-space:nowrap}';
   document.head.appendChild(s);
   ['gesturestart','gesturechange'].forEach(function(e){document.addEventListener(e,function(ev){ev.preventDefault();},{passive:false});});
   /* "harvest" links (menu + footer) go to the old philosophy page, now at /harvest/ */
@@ -24,7 +25,7 @@
    +'.footer_head{display:none!important}'
    +'.projectsHeader_bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,9,6,.55),rgba(10,9,6,.35) 45%,rgba(10,9,6,.8));pointer-events:none}'
    +'.projectsSection_description strong{font-weight:700;letter-spacing:.08em}'
-   +'.projectsSection .phBody{margin-top:0}'
+   +'.projectsSection_texts.phBody{margin-top:32px!important}'
    +'.projectsSection .phQuote{font-size:26px!important;line-height:1.35!important;letter-spacing:.01em}'
    +'@media (min-width:768px){.projectsSection .phQuote{font-size:40px!important}}'
    +'.projectsSection_imgs.phImgs{display:block!important;position:relative!important;width:100%!important;height:auto!important;transform:none!important;margin-left:0!important;margin-right:0!important;left:auto!important;overflow:hidden}'
@@ -34,7 +35,8 @@
    +'.phOne{aspect-ratio:4/5}'
    +'.phGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}'
    +'.phGrid .phFig{aspect-ratio:1}'
-   +'.phFig figcaption{position:absolute;left:12px;bottom:10px;font-size:10px;letter-spacing:.22em;color:rgba(239,235,227,.9);text-shadow:0 1px 8px rgba(0,0,0,.6)}'
+   +'.phFig figcaption{position:absolute;left:12px;bottom:10px;font-size:10px;letter-spacing:.22em;color:rgba(239,235,227,.92);text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}'
+   +'@media (min-width:768px){.projectsSection.-reverse .phImgs{padding-left:8vw!important;box-sizing:border-box!important}}'
    +'@media (max-width:767px){.projectsSection_block{display:flex!important;flex-direction:column!important}.projectsSection_block>.projectsSection_imgs{order:2;margin-top:48px!important}}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 
