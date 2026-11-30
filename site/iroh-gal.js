@@ -23,6 +23,7 @@
   var css=''
    +'.loader{display:none!important}'
    +'.footer_head{display:none!important}'
+   +'.projectsHeader .phTitle{color:#efebe3!important;opacity:0;animation:phIn 1.6s .3s ease forwards;position:relative;z-index:2}@keyframes phIn{to{opacity:1}}'
    +'.projectsHeader_bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,9,6,.55),rgba(10,9,6,.35) 45%,rgba(10,9,6,.8));pointer-events:none}'
    +'.projectsSection_description strong{font-weight:700;letter-spacing:.08em}'
    +'.projectsSection_texts.phBody{margin-top:32px!important}'
@@ -46,7 +47,7 @@
   /* header */
   var L=q(H,'.projectsHeader_label');if(L)L.textContent='philosophy';
   var sp=H.querySelectorAll('.projectsHeader_text .paragraph_text');
-  if(sp[0]){sp[0].textContent='Peace. Love. Unity.';sp[0].style.whiteSpace='nowrap';var pp=sp[0].parentNode;
+  if(sp[0]){sp[0].textContent='Peace. Love. Unity.';sp[0].style.whiteSpace='nowrap';sp[0].removeAttribute('data-mesh-manager');sp[0].removeAttribute('data-fv-in-view');sp[0].classList.add('phTitle');var pp=sp[0].parentNode;
     for(var k=1;k<sp.length;k++)rm(sp[k]);
     [].slice.call(pp.childNodes).forEach(function(n){if(n.nodeType===3)pp.removeChild(n)});}
   var hd=q(H,'.projectsHeader_description');
