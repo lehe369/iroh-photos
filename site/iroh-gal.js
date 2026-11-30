@@ -24,6 +24,7 @@
    +'.loader{display:none!important}'
    +'.footer_head{display:none!important}'
    +'.projectsHeader .phTitle{color:#efebe3!important;opacity:0;animation:phIn 1.6s .3s ease forwards;position:relative;z-index:2}@keyframes phIn{to{opacity:1}}'
+   +'.projectsHeader .projectsHeader_contents{z-index:3!important}.projectsHeader .projectsHeader_bg{z-index:1!important}'
    +'.projectsHeader_bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,9,6,.55),rgba(10,9,6,.35) 45%,rgba(10,9,6,.8));pointer-events:none}'
    +'.projectsSection_description strong{font-weight:700;letter-spacing:.08em}'
    +'.projectsSection_texts.phBody{margin-top:32px!important}'
