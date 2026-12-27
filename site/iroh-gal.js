@@ -12,12 +12,13 @@ var hd=q(H,'.projectsHeader_description');if(hd)hd.innerHTML='These three pillar
 var D=[
 {label:'the source',title:['Return to','the source'],lead:'Beneath every thought lies a stillness you were born from. It was never lost, only buried under noise and hurry. A cup of tea, made slowly and drunk with attention, is a small way back. You don’t travel somewhere new to return to the source. You come home to what was always there, and in a single sip you find a taste of light.',texts:[]},
 {label:'wisdom',title:[],lead:'Wisdom should be gathered from many places.',texts:['Drawn from only one, it hardens. Learn to understand others, and you become whole.']},
-{label:'elements',title:['Tea holds all','four elements'],lead:'',html:true,texts:['<strong>WATER</strong> awakens the leaf and carries its flavour into the cup.','<strong>EARTH</strong> is the leaf itself, grown slowly in Sri Lankan soil.','<strong>FIRE</strong> gives warmth to the water and patience to the brew.','<strong>AIR</strong> cools the cup, carries the aroma, and holds the words shared over tea.','Our process ideology is simple: quality over quantity. We let the leaf set the pace. Every leaf is picked, rolled and dried by hand, slowly, the way tea was made long before machines. We are not here to sell as much tea as possible. We are here to respect the plant and keep the essence of the leaf.']},
+{label:'elements',el4:true,title:['Tea holds all','four elements'],lead:'',texts:[]},
+{label:'our process',title:['Quality over','quantity'],lead:'We let the leaf set the pace. Every leaf is picked, rolled and dried by hand, slowly, the way tea was made long before machines.',texts:['We are not here to sell as much tea as possible. We are here to respect the plant and keep the essence of the leaf.']},
 {label:'why iroh',title:['Why IROH'],lead:'IROH is named after an old teacher who found wisdom in a simple cup of tea.',texts:['To him, every cup was a moment of peace, a chance to listen and a gift to share. He never drank tea carelessly. Neither do we.']}
 ];
 var secs=[].slice.call(document.querySelectorAll('.projectsSection'));if(!secs.length)return;
 while(secs.length<D.length){var last=secs[secs.length-1];var c=last.cloneNode(true);c.classList.toggle('-reverse');last.parentNode.insertBefore(c,last.nextSibling);secs.push(c);}
-secs.forEach(function(s,i){var d=D[i];if(!d){rm(s);return;}
+secs.forEach(function(s,i){var d=D[i];if(!d){rm(s);return;}if(d.el4)s.setAttribute('data-el4','');
 var lb=q(s,'.projectsSection_label');if(lb)lb.textContent=d.label;
 var n=q(s,'.projectsSection_titleNumber');if(n)n.textContent=('0'+(i+1)).slice(-2);
 var h=q(s,'h2.paragraph');if(h){if(d.title.length)h.innerHTML=d.title.map(function(t){return '<span class="paragraph_text" data-mesh-manager="common-text-mesh">'+t+'</span>'}).join(' ');else rm(h);}
