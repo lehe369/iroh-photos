@@ -9,19 +9,19 @@
          ['fire','Fire','Gives warmth to the water and patience to the brew.']];
   var ez='cubic-bezier(.22,.7,.2,1)';
   var css='.el4{position:relative;display:grid;grid-template-columns:1fr 1fr;color:#efebe3;margin:0 0 11vw;--gap:46px;--p:44px}'
-  +'.el4 .q{display:flex;flex-direction:column;min-height:360px;padding:var(--p) max(var(--p),calc(50vw - 506px));box-sizing:border-box;opacity:0;transition:opacity 1.6s ease}'
+  +'.el4 .q{display:flex;flex-direction:column;min-height:360px;padding:var(--p) max(var(--p),calc(50vw - 506px));box-sizing:border-box;opacity:0;transition:opacity .8s ease}'
   +'.el4 .q svg{width:62px;height:62px;fill:currentColor;display:block}'
   +'.el4 .q h3{font:400 16px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;margin:0}'
   +'.el4 .q p{font-family:"Shippori Mincho",serif;font-size:clamp(12px,1vw,18px);line-height:2.4;color:rgb(217,215,212);margin:14px 0 0;max-width:23em;text-wrap:balance}'
   +'.el4 .r{align-items:flex-end;text-align:right}'
   +'.el4 .t svg{margin-bottom:34px}.el4 .b{justify-content:flex-end}.el4 .b svg{margin-top:34px}'
-  +'.el4 .ln{position:absolute;background:rgba(239,235,227,.34);transition:transform 1.8s '+ez+'}'
+  +'.el4 .ln{position:absolute;background:rgba(239,235,227,.34);transition:transform .9s '+ez+'}'
   +'.el4 .v{left:50%;width:1px;height:calc(50% - var(--gap))}.el4 .h{top:50%;height:1px;width:calc(50% - var(--gap))}'
   +'.el4 .v1{top:0;transform:scaleY(0);transform-origin:bottom}.el4 .v2{bottom:0;transform:scaleY(0);transform-origin:top}'
   +'.el4 .h1{left:0;transform:scaleX(0);transform-origin:right}.el4 .h2{right:0;transform:scaleX(0);transform-origin:left}'
-  +'.el4 .fl{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;fill:currentColor;opacity:0;transition:opacity 1.6s ease .7s}'
+  +'.el4 .fl{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;fill:currentColor;opacity:0;transition:opacity .8s ease .15s}'
   +'.el4.on .ln{transform:none}.el4.on .fl{opacity:1}.el4.on .q{opacity:1}'
-  +'.el4.on .q:nth-of-type(1){transition-delay:1.2s}.el4.on .q:nth-of-type(2){transition-delay:1.45s}.el4.on .q:nth-of-type(4){transition-delay:1.7s}.el4.on .q:nth-of-type(3){transition-delay:1.95s}'
+  +'.el4.on .q:nth-of-type(1){transition-delay:.1s}.el4.on .q:nth-of-type(2){transition-delay:.18s}.el4.on .q:nth-of-type(4){transition-delay:.26s}.el4.on .q:nth-of-type(3){transition-delay:.34s}'
   +'[data-el4] .projectsSection_content{padding-block-end:7vw!important}'
   +'@media (max-width:767px){[data-el4] .projectsSection_content{padding-block-end:15vw!important}'
   +'.el4{--gap:32px;--p:6.6vw;margin-bottom:30vw}.el4 .q{min-height:67vw}'
@@ -38,5 +38,5 @@
     +'<i class="ln v v1"></i><i class="ln v v2"></i><i class="ln h h1"></i><i class="ln h h2"></i>'+sv('flower','fl');
   sec.appendChild(g);
   if(!('IntersectionObserver' in window)){g.classList.add('on');return;}
-  new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){g.classList.add('on');o.disconnect();}})},{threshold:.3}).observe(g);
+  new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){g.classList.add('on');o.disconnect();}})},{threshold:.08}).observe(g);
 })();
