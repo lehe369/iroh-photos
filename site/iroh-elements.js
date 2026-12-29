@@ -10,11 +10,11 @@
          ['fire','Fire','Gives warmth to the water and patience to the brew.']];
   var ez='cubic-bezier(.22,.7,.2,1)';
   var css='.el4{position:relative;display:grid;grid-template-columns:1fr 1fr;color:#efebe3;margin:0 0 11vw;--gap:46px;--p:44px}'
-  +'.el4 .q{display:flex;flex-direction:column;min-height:360px;padding:var(--p) max(var(--p),calc(50vw - 506px));box-sizing:border-box;opacity:0;transition:opacity .8s ease}'
-  +'.el4 .q svg{width:auto;height:66px;align-self:flex-start;fill:currentColor;display:block}'
-  +'.el4 .q h3{font:400 16px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;margin:0}'
+  +'.el4 .q{display:flex;flex-direction:column;min-height:360px;align-items:center;text-align:center;padding:var(--p);box-sizing:border-box;opacity:0;transition:opacity .8s ease}'
+  +'.el4 .q svg{width:auto;height:66px;fill:currentColor;display:block}'
+  +'.el4 .q h3{font:400 16px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;margin:0;padding-left:.16em}'
   +'.el4 .q p{font-family:"Shippori Mincho",serif;font-size:clamp(12px,1vw,18px);line-height:2.4;color:rgb(217,215,212);margin:14px 0 0;max-width:23em;text-wrap:balance}'
-  +'.el4 .r svg{align-self:flex-end!important}.el4 .r{align-items:flex-end;text-align:right}'
+  +'.el4 .t{padding-top:84px}.el4 .b{padding-bottom:84px}'
   +'.el4 .t svg{margin-bottom:34px}.el4 .b{justify-content:flex-end}.el4 .b svg{margin-top:34px}'
   +'.el4 .ln{position:absolute;background:rgba(239,235,227,.34);transition:transform .9s '+ez+'}'
   +'.el4 .v{left:50%;width:1px;height:calc(50% - var(--gap))}.el4 .h{top:50%;height:1px;width:calc(50% - var(--gap))}'
@@ -28,7 +28,7 @@
   +'.el4{--gap:32px;--p:6.6vw;margin-bottom:30vw}.el4 .q{min-height:67vw}'
   +'.el4 .q svg{height:50px}.el4 .t svg{margin-bottom:24px}.el4 .b svg{margin-top:24px}'
   +'.el4 .q h3{font-size:12.5px}.el4 .q p{font-size:2.9851vw;line-height:2.1;margin-top:10px}'
-  +'.el4 .t{padding-bottom:42px}.el4 .b{padding-top:42px}'
+  +'.el4 .t{padding-top:8vw;padding-bottom:42px}.el4 .b{padding-top:42px;padding-bottom:8vw}'
   +'.el4 .fl{width:42px;height:42px;margin:-21px 0 0 -21px}}'
   +'@media (prefers-reduced-motion:reduce){.el4 .ln,.el4 .fl,.el4 .q{transition:none!important}}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
