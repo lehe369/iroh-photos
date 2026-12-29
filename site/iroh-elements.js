@@ -14,8 +14,8 @@
   +'.el4 .q svg{width:auto;height:66px;fill:currentColor;display:block}'
   +'.el4 .q h3{font:400 16px/1 Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;margin:0;padding-left:.16em}'
   +'.el4 .q p{font-family:"Shippori Mincho",serif;font-size:clamp(12px,1vw,18px);line-height:2.4;color:rgb(217,215,212);margin:14px 0 0;max-width:23em;text-wrap:balance}'
-  +'.el4 .t{padding-top:84px}.el4 .b{padding-bottom:84px}'
-  +'.el4 .t svg{margin-bottom:34px}.el4 .b{justify-content:flex-end}.el4 .b svg{margin-top:34px}'
+  +'.el4 .t{padding-top:64px}.el4 .b{padding-top:84px}'
+  +'.el4 .q svg{margin-bottom:34px}'
   +'.el4 .ln{position:absolute;background:rgba(239,235,227,.34);transition:transform .9s '+ez+'}'
   +'.el4 .v{left:50%;width:1px;height:calc(50% - var(--gap))}.el4 .h{top:50%;height:1px;width:calc(50% - var(--gap))}'
   +'.el4 .v1{top:0;transform:scaleY(0);transform-origin:bottom}.el4 .v2{bottom:0;transform:scaleY(0);transform-origin:top}'
@@ -26,16 +26,16 @@
   +'[data-el4] .projectsSection_content{padding-block-end:7vw!important}'
   +'@media (max-width:767px){[data-el4] .projectsSection_content{padding-block-end:15vw!important}'
   +'.el4{--gap:32px;--p:6.6vw;margin-bottom:30vw}.el4 .q{min-height:67vw}'
-  +'.el4 .q svg{height:50px}.el4 .t svg{margin-bottom:24px}.el4 .b svg{margin-top:24px}'
+  +'.el4 .q svg{height:50px}.el4 .q svg{margin-bottom:24px}'
   +'.el4 .q h3{font-size:12.5px}.el4 .q p{font-size:2.9851vw;line-height:2.1;margin-top:10px}'
-  +'.el4 .t{padding-top:8vw;padding-bottom:42px}.el4 .b{padding-top:42px;padding-bottom:8vw}'
+  +'.el4 .t{padding-top:8vw;padding-bottom:42px}.el4 .b{padding-top:50px;padding-bottom:4vw}'
   +'.el4 .fl{width:42px;height:42px;margin:-21px 0 0 -21px}}'
   +'@media (prefers-reduced-motion:reduce){.el4 .ln,.el4 .fl,.el4 .q{transition:none!important}}';
   var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
   var sv=function(k,c){return '<svg class="'+(c||'')+'" viewBox="'+(VB[k]||'0 0 100 100')+'" aria-hidden="true"><path d="'+S[k]+'"/></svg>'};
   var g=document.createElement('div');g.className='el4';
   g.innerHTML=E.map(function(e,i){var top=i<2,tx='<h3>'+e[1]+'</h3><p>'+e[2]+'</p>';
-    return '<div class="q '+(top?'t':'b')+(i%2?' r':'')+'">'+(top?sv(e[0])+tx:tx+sv(e[0]))+'</div>'}).join('')
+    return '<div class="q '+(top?'t':'b')+(i%2?' r':'')+'">'+sv(e[0])+tx+'</div>'}).join('')
     +'<i class="ln v v1"></i><i class="ln v v2"></i><i class="ln h h1"></i><i class="ln h h2"></i>'+sv('flower','fl');
   sec.appendChild(g);
   if(!('IntersectionObserver' in window)){g.classList.add('on');return;}
